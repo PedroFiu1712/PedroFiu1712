@@ -48,7 +48,7 @@ I build complete web applications — from database design to production deploy.
 
 ## 📦 Projects
 
-### 🔧 [YPF Workshop Management System]([www.gestionherramientas.com](https://www.gestionherramientas.com/login))
+### 🔧 [YPF Workshop Management System](https://www.gestionherramientas.com/login)
 > Full stack web app in production for managing a real mechanic workshop.
 
 Built to replace a zero-traceability system that relied entirely on the manager's memory. Handles tools, consumable supplies, periodic maintenance and employees — with two separate panels (admin on desktop, employees on mobile).
